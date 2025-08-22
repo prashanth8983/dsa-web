@@ -1,0 +1,2636 @@
+[
+  {
+    "title": "Array Patterns",
+    "count": 45,
+    "questions": [
+      {
+        "problem": "Two Sum",
+        "difficulty": "Easy",
+        "pattern": "Prefix Sum",
+        "concepts": "HashMap, Target Sum",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Subarray Sum Equals K",
+        "difficulty": "Medium",
+        "pattern": "Prefix Sum",
+        "concepts": "HashMap, Cumulative Sum",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Maximum Subarray",
+        "difficulty": "Easy",
+        "pattern": "Kadane's Algorithm",
+        "concepts": "Dynamic Programming",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Product of Array Except Self",
+        "difficulty": "Medium",
+        "pattern": "Prefix Sum",
+        "concepts": "Left/Right Products",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Range Sum Query - Immutable",
+        "difficulty": "Easy",
+        "pattern": "Prefix Sum",
+        "concepts": "Precomputation",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Find Pivot Index",
+        "difficulty": "Easy",
+        "pattern": "Prefix Sum",
+        "concepts": "Left/Right Balance",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Continuous Subarray Sum",
+        "difficulty": "Medium",
+        "pattern": "Prefix Sum",
+        "concepts": "Modular Arithmetic",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Maximum Size Subarray Sum Equals k",
+        "difficulty": "Medium",
+        "pattern": "Prefix Sum",
+        "concepts": "HashMap Optimization",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "pattern": "Sliding Window",
+        "concepts": "Character Frequency",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "HashSet, Two Pointers",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Sliding Window Maximum",
+        "difficulty": "Hard",
+        "pattern": "Sliding Window",
+        "concepts": "Deque, Monotonic Queue",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Permutation in String",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "Character Count Match",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Find All Anagrams in a String",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "Frequency Matching",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Fruit Into Baskets",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "At Most K Distinct",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Longest Repeating Character Replacement",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "Character Replacement",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Container With Most Water",
+        "difficulty": "Medium",
+        "pattern": "Two Pointers",
+        "concepts": "Greedy Approach",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "3Sum",
+        "difficulty": "Medium",
+        "pattern": "Two Pointers",
+        "concepts": "Three Pointer Technique",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "pattern": "Two Pointers",
+        "concepts": "Left/Right Max Heights",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Remove Duplicates from Sorted Array",
+        "difficulty": "Easy",
+        "pattern": "Two Pointers",
+        "concepts": "In-place Modification",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Squares of a Sorted Array",
+        "difficulty": "Easy",
+        "pattern": "Two Pointers",
+        "concepts": "Merge from Ends",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Search in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "pattern": "Binary Search",
+        "concepts": "Modified Binary Search",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Find First and Last Position",
+        "difficulty": "Medium",
+        "pattern": "Binary Search",
+        "concepts": "Left/Right Bounds",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Peak Index in a Mountain Array",
+        "difficulty": "Easy",
+        "pattern": "Binary Search",
+        "concepts": "Unimodal Search",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Search Insert Position",
+        "difficulty": "Easy",
+        "pattern": "Binary Search",
+        "concepts": "Lower Bound",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Find Minimum in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "pattern": "Binary Search",
+        "concepts": "Rotation Point",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Sort Colors",
+        "difficulty": "Medium",
+        "pattern": "Dutch National Flag",
+        "concepts": "Three-way Partitioning",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Partition Labels",
+        "difficulty": "Medium",
+        "pattern": "Dutch National Flag",
+        "concepts": "Last Occurrence Tracking",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Find All Numbers Disappeared in an Array",
+        "difficulty": "Easy",
+        "pattern": "Cyclic Sort",
+        "concepts": "In-place Marking",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Find the Duplicate Number",
+        "difficulty": "Medium",
+        "pattern": "Cyclic Sort",
+        "concepts": "Floyd's Algorithm",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "First Missing Positive",
+        "difficulty": "Hard",
+        "pattern": "Cyclic Sort",
+        "concepts": "Index-Value Mapping",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Largest Rectangle in Histogram",
+        "difficulty": "Hard",
+        "pattern": "Monotonic Stack",
+        "concepts": "Next/Previous Smaller",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Daily Temperatures",
+        "difficulty": "Medium",
+        "pattern": "Monotonic Stack",
+        "concepts": "Next Greater Element",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Next Greater Element I",
+        "difficulty": "Easy",
+        "pattern": "Monotonic Stack",
+        "concepts": "Stack + HashMap",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Remove K Digits",
+        "difficulty": "Medium",
+        "pattern": "Monotonic Stack",
+        "concepts": "Greedy + Stack",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Group Anagrams",
+        "difficulty": "Medium",
+        "pattern": "Hashing",
+        "concepts": "Character Frequency Map",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Valid Anagram",
+        "difficulty": "Easy",
+        "pattern": "Hashing",
+        "concepts": "Frequency Count",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Contains Duplicate",
+        "difficulty": "Easy",
+        "pattern": "Hashing",
+        "concepts": "HashSet",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Intersection of Two Arrays II",
+        "difficulty": "Easy",
+        "pattern": "Hashing",
+        "concepts": "Frequency Map",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Top K Frequent Elements",
+        "difficulty": "Medium",
+        "pattern": "Hashing",
+        "concepts": "Frequency + Heap",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Majority Element",
+        "difficulty": "Easy",
+        "pattern": "Hashing",
+        "concepts": "Boyer-Moore Voting",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "4Sum",
+        "difficulty": "Medium",
+        "pattern": "Hashing",
+        "concepts": "Nested Loops + HashMap",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "pattern": "Hashing",
+        "concepts": "Union Find Alternative",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Insert Delete GetRandom O(1)",
+        "difficulty": "Medium",
+        "pattern": "Hashing",
+        "concepts": "ArrayList + HashMap",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Design HashSet",
+        "difficulty": "Easy",
+        "pattern": "Hashing",
+        "concepts": "Array/List Implementation",
+        "patternGroup": "Array Patterns"
+      },
+      {
+        "problem": "Design HashMap",
+        "difficulty": "Easy",
+        "pattern": "Hashing",
+        "concepts": "Collision Resolution",
+        "patternGroup": "Array Patterns"
+      }
+    ]
+  },
+  {
+    "title": "String Patterns",
+    "count": 35,
+    "questions": [
+      {
+        "problem": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "Expand Around Centers",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Palindromic Substrings",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "Count All Palindromes",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Valid Palindrome",
+        "difficulty": "Easy",
+        "pattern": "Two Pointers",
+        "concepts": "Alphanumeric Only",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Longest Palindrome",
+        "difficulty": "Easy",
+        "pattern": "Hashing",
+        "concepts": "Character Frequency",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Implement strStr()",
+        "difficulty": "Easy",
+        "pattern": "String Matching",
+        "concepts": "KMP Algorithm",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Find All Anagrams in a String",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "Character Frequency Window",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "pattern": "Sliding Window",
+        "concepts": "Character Count Matching",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Longest Substring with At Most K Distinct Characters",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "Distinct Character Count",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Longest Substring with At Most Two Distinct Characters",
+        "difficulty": "Medium",
+        "pattern": "Sliding Window",
+        "concepts": "Character Frequency Map",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "String to Integer (atoi)",
+        "difficulty": "Medium",
+        "pattern": "String Parsing",
+        "concepts": "Edge Case Handling",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "ZigZag Conversion",
+        "difficulty": "Medium",
+        "pattern": "String Manipulation",
+        "concepts": "Pattern Recognition",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Integer to Roman",
+        "difficulty": "Medium",
+        "pattern": "String Construction",
+        "concepts": "Greedy Mapping",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Roman to Integer",
+        "difficulty": "Easy",
+        "pattern": "String Parsing",
+        "concepts": "Rule-based Processing",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "pattern": "String Comparison",
+        "concepts": "Vertical/Horizontal Scanning",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Add Binary",
+        "difficulty": "Easy",
+        "pattern": "String Math",
+        "concepts": "Carry Propagation",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Multiply Strings",
+        "difficulty": "Medium",
+        "pattern": "String Math",
+        "concepts": "Elementary Multiplication",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Compare Version Numbers",
+        "difficulty": "Medium",
+        "pattern": "String Parsing",
+        "concepts": "Split and Compare",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Restore IP Addresses",
+        "difficulty": "Medium",
+        "pattern": "Backtracking",
+        "concepts": "Constraint Validation",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Word Break",
+        "difficulty": "Medium",
+        "pattern": "Dynamic Programming",
+        "concepts": "String Segmentation",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Word Break II",
+        "difficulty": "Hard",
+        "pattern": "Backtracking + DP",
+        "concepts": "All Valid Segmentations",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Palindrome Partitioning",
+        "difficulty": "Medium",
+        "pattern": "Backtracking",
+        "concepts": "All Valid Partitions",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Edit Distance",
+        "difficulty": "Hard",
+        "pattern": "Dynamic Programming",
+        "concepts": "String Transformation",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Longest Common Subsequence",
+        "difficulty": "Medium",
+        "pattern": "Dynamic Programming",
+        "concepts": "2D DP on Strings",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Distinct Subsequences",
+        "difficulty": "Hard",
+        "pattern": "Dynamic Programming",
+        "concepts": "Count Subsequences",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Regular Expression Matching",
+        "difficulty": "Hard",
+        "pattern": "Dynamic Programming",
+        "concepts": "Pattern Matching",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Wildcard Matching",
+        "difficulty": "Hard",
+        "pattern": "Dynamic Programming",
+        "concepts": "Wildcard Patterns",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Decode Ways",
+        "difficulty": "Medium",
+        "pattern": "Dynamic Programming",
+        "concepts": "String Decoding",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Valid Parentheses",
+        "difficulty": "Easy",
+        "pattern": "Stack",
+        "concepts": "Bracket Matching",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Generate Parentheses",
+        "difficulty": "Medium",
+        "pattern": "Backtracking",
+        "concepts": "Valid Combinations",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Remove Invalid Parentheses",
+        "difficulty": "Hard",
+        "pattern": "BFS",
+        "concepts": "Minimum Removals",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Longest Valid Parentheses",
+        "difficulty": "Hard",
+        "pattern": "Stack/DP",
+        "concepts": "Maximum Valid Length",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Basic Calculator",
+        "difficulty": "Hard",
+        "pattern": "Stack",
+        "concepts": "Expression Evaluation",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Basic Calculator II",
+        "difficulty": "Medium",
+        "pattern": "Stack",
+        "concepts": "Operator Precedence",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Evaluate Reverse Polish Notation",
+        "difficulty": "Medium",
+        "pattern": "Stack",
+        "concepts": "Postfix Evaluation",
+        "patternGroup": "String Patterns"
+      },
+      {
+        "problem": "Text Justification",
+        "difficulty": "Hard",
+        "pattern": "String Formatting",
+        "concepts": "Greedy Line Filling",
+        "patternGroup": "String Patterns"
+      }
+    ]
+  },
+  {
+    "title": "Stack & Queue Patterns",
+    "count": 25,
+    "questions": [
+      {
+        "problem": "Valid Parentheses",
+        "difficulty": "Easy",
+        "pattern": "Basic Stack",
+        "concepts": "Matching Brackets",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Min Stack",
+        "difficulty": "Easy",
+        "pattern": "Basic Stack",
+        "concepts": "Auxiliary Minimum Stack",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Implement Stack using Queues",
+        "difficulty": "Easy",
+        "pattern": "Basic Stack",
+        "concepts": "Queue-based Implementation",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Implement Queue using Stacks",
+        "difficulty": "Easy",
+        "pattern": "Basic Queue",
+        "concepts": "Stack-based Implementation",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Next Greater Element I",
+        "difficulty": "Easy",
+        "pattern": "Monotonic Stack",
+        "concepts": "Decreasing Stack",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Next Greater Element II",
+        "difficulty": "Medium",
+        "pattern": "Monotonic Stack",
+        "concepts": "Circular Array",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Daily Temperatures",
+        "difficulty": "Medium",
+        "pattern": "Monotonic Stack",
+        "concepts": "Index-based Stack",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Largest Rectangle in Histogram",
+        "difficulty": "Hard",
+        "pattern": "Monotonic Stack",
+        "concepts": "Height-based Areas",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Maximal Rectangle",
+        "difficulty": "Hard",
+        "pattern": "Monotonic Stack",
+        "concepts": "Histogram Extension",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Remove K Digits",
+        "difficulty": "Medium",
+        "pattern": "Monotonic Stack",
+        "concepts": "Greedy Digit Removal",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Create Maximum Number",
+        "difficulty": "Hard",
+        "pattern": "Monotonic Stack",
+        "concepts": "Merge Sequences",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Basic Calculator",
+        "difficulty": "Hard",
+        "pattern": "Expression Evaluation",
+        "concepts": "Operator Stack",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Basic Calculator II",
+        "difficulty": "Medium",
+        "pattern": "Expression Evaluation",
+        "concepts": "Precedence Handling",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Evaluate Reverse Polish Notation",
+        "difficulty": "Medium",
+        "pattern": "Expression Evaluation",
+        "concepts": "Postfix Notation",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Decode String",
+        "difficulty": "Medium",
+        "pattern": "Recursion Simulation",
+        "concepts": "Nested Brackets",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Remove Duplicate Letters",
+        "difficulty": "Medium",
+        "pattern": "Monotonic Stack",
+        "concepts": "Lexicographic Order",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Binary Tree Inorder Traversal",
+        "difficulty": "Easy",
+        "pattern": "DFS Using Stack",
+        "concepts": "Iterative Traversal",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Binary Tree Preorder Traversal",
+        "difficulty": "Easy",
+        "pattern": "DFS Using Stack",
+        "concepts": "Iterative Preorder",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Binary Tree Postorder Traversal",
+        "difficulty": "Easy",
+        "pattern": "DFS Using Stack",
+        "concepts": "Iterative Postorder",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Binary Tree Level Order Traversal",
+        "difficulty": "Medium",
+        "pattern": "BFS Using Queue",
+        "concepts": "Level-by-level Processing",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Binary Tree Zigzag Level Order Traversal",
+        "difficulty": "Medium",
+        "pattern": "BFS Using Queue",
+        "concepts": "Alternating Direction",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Sliding Window Maximum",
+        "difficulty": "Hard",
+        "pattern": "Monotonic Queue",
+        "concepts": "Deque for Sliding Maximum",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Design Circular Queue",
+        "difficulty": "Medium",
+        "pattern": "Circular Queue",
+        "concepts": "Ring Buffer Implementation",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "Design Circular Deque",
+        "difficulty": "Medium",
+        "pattern": "Deque",
+        "concepts": "Double-ended Queue",
+        "patternGroup": "Stack & Queue Patterns"
+      },
+      {
+        "problem": "LRU Cache",
+        "difficulty": "Medium",
+        "pattern": "LRU Cache",
+        "concepts": "HashMap + Doubly Linked List",
+        "patternGroup": "Stack & Queue Patterns"
+      }
+    ]
+  },
+  {
+    "title": "HashMap Patterns",
+    "count": 30,
+    "questions": [
+      {
+        "problem": "Two Sum",
+        "difficulty": "Easy",
+        "pattern": "Basic Ops",
+        "concepts": "Target Sum with HashMap",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Contains Duplicate",
+        "difficulty": "Easy",
+        "pattern": "Basic Ops",
+        "concepts": "HashSet for Duplicates",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Contains Duplicate II",
+        "difficulty": "Easy",
+        "pattern": "Index Tracking",
+        "concepts": "Index Difference Constraint",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Valid Anagram",
+        "difficulty": "Easy",
+        "pattern": "Frequency Count",
+        "concepts": "Character Frequency Map",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Group Anagrams",
+        "difficulty": "Medium",
+        "pattern": "Frequency Count",
+        "concepts": "Sorted String as Key",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Majority Element",
+        "difficulty": "Easy",
+        "pattern": "Frequency Count",
+        "concepts": "Count Majority Element",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Top K Frequent Elements",
+        "difficulty": "Medium",
+        "pattern": "Frequency Count",
+        "concepts": "Heap + Frequency Map",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "First Unique Character in a String",
+        "difficulty": "Easy",
+        "pattern": "Frequency Count",
+        "concepts": "Single Pass Frequency",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Find All Anagrams in a String",
+        "difficulty": "Medium",
+        "pattern": "Hash + Sliding Window",
+        "concepts": "Character Frequency Match",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "pattern": "Hash + Sliding Window",
+        "concepts": "Character Count Matching",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Permutation in String",
+        "difficulty": "Medium",
+        "pattern": "Hash + Sliding Window",
+        "concepts": "Fixed Window Permutation",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "pattern": "Hash + Sliding Window",
+        "concepts": "Character Index Tracking",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Subarray Sum Equals K",
+        "difficulty": "Medium",
+        "pattern": "Hash + Math",
+        "concepts": "Prefix Sum + HashMap",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Continuous Subarray Sum",
+        "difficulty": "Medium",
+        "pattern": "Hash + Math",
+        "concepts": "Modular Arithmetic",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "3Sum",
+        "difficulty": "Medium",
+        "pattern": "Hash + Math",
+        "concepts": "Three Pointer + HashMap",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "4Sum",
+        "difficulty": "Medium",
+        "pattern": "Hash + Math",
+        "concepts": "Four Sum with HashMap",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "pattern": "Hash Set",
+        "concepts": "Union Find Alternative",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Design HashMap",
+        "difficulty": "Easy",
+        "pattern": "Basic Ops",
+        "concepts": "Hash Function + Collision",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Design HashSet",
+        "difficulty": "Easy",
+        "pattern": "Hash Set",
+        "concepts": "Set Implementation",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Insert Delete GetRandom O(1)",
+        "difficulty": "Medium",
+        "pattern": "Index Tracking",
+        "concepts": "Array + HashMap",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "LRU Cache",
+        "difficulty": "Medium",
+        "pattern": "Caching",
+        "concepts": "HashMap + Doubly LinkedList",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "LFU Cache",
+        "difficulty": "Hard",
+        "pattern": "Caching",
+        "concepts": "Frequency-based Eviction",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "All O`one Data Structure",
+        "difficulty": "Hard",
+        "pattern": "Caching",
+        "concepts": "Min/Max in O(1)",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Word Pattern",
+        "difficulty": "Easy",
+        "pattern": "Index Tracking",
+        "concepts": "Bijective Mapping",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Isomorphic Strings",
+        "difficulty": "Easy",
+        "pattern": "Index Tracking",
+        "concepts": "Character Mapping",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Jewels and Stones",
+        "difficulty": "Easy",
+        "pattern": "Hash Set",
+        "concepts": "Set Membership",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Unique Email Addresses",
+        "difficulty": "Easy",
+        "pattern": "Hash Set",
+        "concepts": "String Processing + Set",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Number of Good Pairs",
+        "difficulty": "Easy",
+        "pattern": "Frequency Count",
+        "concepts": "Combinatorial Counting",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Maximum Number of Balloons",
+        "difficulty": "Easy",
+        "pattern": "Frequency Count",
+        "concepts": "Character Constraint",
+        "patternGroup": "HashMap Patterns"
+      },
+      {
+        "problem": "Sort Characters By Frequency",
+        "difficulty": "Medium",
+        "pattern": "Frequency Count",
+        "concepts": "Frequency-based Sorting",
+        "patternGroup": "HashMap Patterns"
+      }
+    ]
+  },
+  {
+    "title": "Linked List Patterns",
+    "count": 20,
+    "questions": [
+      {
+        "problem": "Reverse Linked List",
+        "difficulty": "Easy",
+        "pattern": "Basic Ops",
+        "concepts": "Iterative/Recursive Reversal",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Merge Two Sorted Lists",
+        "difficulty": "Easy",
+        "pattern": "Merge/Split",
+        "concepts": "Two-pointer Merge",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Remove Duplicates from Sorted List",
+        "difficulty": "Easy",
+        "pattern": "Basic Ops",
+        "concepts": "Single Pass Removal",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Linked List Cycle",
+        "difficulty": "Easy",
+        "pattern": "Two Pointers (Fast/Slow)",
+        "concepts": "Floyd's Tortoise and Hare",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Linked List Cycle II",
+        "difficulty": "Medium",
+        "pattern": "Two Pointers (Fast/Slow)",
+        "concepts": "Cycle Detection + Starting Point",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Middle of the Linked List",
+        "difficulty": "Easy",
+        "pattern": "Two Pointers (Fast/Slow)",
+        "concepts": "Fast/Slow Pointer Technique",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Palindrome Linked List",
+        "difficulty": "Easy",
+        "pattern": "Two Pointers (Fast/Slow)",
+        "concepts": "Reverse + Compare",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Remove Nth Node From End of List",
+        "difficulty": "Medium",
+        "pattern": "Two Pointers",
+        "concepts": "Gap Maintenance",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Intersection of Two Linked Lists",
+        "difficulty": "Easy",
+        "pattern": "Two Pointers",
+        "concepts": "Length Alignment",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Add Two Numbers",
+        "difficulty": "Medium",
+        "pattern": "Math Ops",
+        "concepts": "Carry Propagation",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Add Two Numbers II",
+        "difficulty": "Medium",
+        "pattern": "Math Ops",
+        "concepts": "Stack for Reverse Addition",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Reverse Nodes in k-Group",
+        "difficulty": "Hard",
+        "pattern": "Merge/Split",
+        "concepts": "Group-wise Reversal",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Swap Nodes in Pairs",
+        "difficulty": "Medium",
+        "pattern": "Basic Ops",
+        "concepts": "Pairwise Swapping",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Rotate List",
+        "difficulty": "Medium",
+        "pattern": "Cycle Handling",
+        "concepts": "Circular List + Break",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Partition List",
+        "difficulty": "Medium",
+        "pattern": "Merge/Split",
+        "concepts": "Two Separate Lists",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Sort List",
+        "difficulty": "Medium",
+        "pattern": "Merge/Split",
+        "concepts": "Merge Sort on LinkedList",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Reorder List",
+        "difficulty": "Medium",
+        "pattern": "Merge/Split",
+        "concepts": "Split + Reverse + Merge",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Copy List with Random Pointer",
+        "difficulty": "Medium",
+        "pattern": "Deep Copy",
+        "concepts": "HashMap for Node Mapping",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Flatten a Multilevel Doubly Linked List",
+        "difficulty": "Medium",
+        "pattern": "Deep Copy",
+        "concepts": "DFS Traversal",
+        "patternGroup": "Linked List Patterns"
+      },
+      {
+        "problem": "Design Linked List",
+        "difficulty": "Medium",
+        "pattern": "Basic Ops",
+        "concepts": "Implementation from Scratch",
+        "patternGroup": "Linked List Patterns"
+      }
+    ]
+  },
+  {
+    "title": "Tree Patterns",
+    "count": 40,
+    "questions": [
+      {
+        "problem": "Binary Tree Inorder Traversal",
+        "difficulty": "Easy",
+        "pattern": "Tree Traversal",
+        "concepts": "Recursive/Iterative Inorder",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Preorder Traversal",
+        "difficulty": "Easy",
+        "pattern": "Tree Traversal",
+        "concepts": "Recursive/Iterative Preorder",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Postorder Traversal",
+        "difficulty": "Easy",
+        "pattern": "Tree Traversal",
+        "concepts": "Recursive/Iterative Postorder",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Level Order Traversal",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Level-by-level Processing",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Level Order Traversal II",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Bottom-up Level Order",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Zigzag Level Order Traversal",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Alternating Direction BFS",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Right Side View",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Rightmost Node per Level",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Average of Levels in Binary Tree",
+        "difficulty": "Easy",
+        "pattern": "BFS",
+        "concepts": "Level Averaging",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Maximum Depth of Binary Tree",
+        "difficulty": "Easy",
+        "pattern": "DFS",
+        "concepts": "Recursive Height Calculation",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Minimum Depth of Binary Tree",
+        "difficulty": "Easy",
+        "pattern": "BFS/DFS",
+        "concepts": "Shortest Path to Leaf",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Same Tree",
+        "difficulty": "Easy",
+        "pattern": "DFS",
+        "concepts": "Structural Comparison",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Symmetric Tree",
+        "difficulty": "Easy",
+        "pattern": "DFS",
+        "concepts": "Mirror Comparison",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Invert Binary Tree",
+        "difficulty": "Easy",
+        "pattern": "DFS",
+        "concepts": "Recursive/Iterative Inversion",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Path Sum",
+        "difficulty": "Easy",
+        "pattern": "DFS",
+        "concepts": "Root-to-Leaf Path Sum",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Path Sum II",
+        "difficulty": "Medium",
+        "pattern": "DFS",
+        "concepts": "All Root-to-Leaf Paths",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Path Sum III",
+        "difficulty": "Medium",
+        "pattern": "DFS",
+        "concepts": "Any Path with Target Sum",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Maximum Path Sum",
+        "difficulty": "Hard",
+        "pattern": "DFS",
+        "concepts": "Global Maximum Path",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Diameter of Binary Tree",
+        "difficulty": "Easy",
+        "pattern": "DFS",
+        "concepts": "Longest Path Through Node",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Balanced Binary Tree",
+        "difficulty": "Easy",
+        "pattern": "DFS",
+        "concepts": "Height Balance Check",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Lowest Common Ancestor of a Binary Tree",
+        "difficulty": "Medium",
+        "pattern": "LCA",
+        "concepts": "Post-order LCA Finding",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Lowest Common Ancestor of a Binary Search Tree",
+        "difficulty": "Easy",
+        "pattern": "LCA",
+        "concepts": "BST Property Utilization",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Validate Binary Search Tree",
+        "difficulty": "Medium",
+        "pattern": "BST Ops",
+        "concepts": "Inorder Traversal Validation",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Search in a Binary Search Tree",
+        "difficulty": "Easy",
+        "pattern": "BST Ops",
+        "concepts": "BST Search Property",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Insert into a Binary Search Tree",
+        "difficulty": "Medium",
+        "pattern": "BST Ops",
+        "concepts": "BST Insertion Rules",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Delete Node in a BST",
+        "difficulty": "Medium",
+        "pattern": "BST Ops",
+        "concepts": "BST Deletion Cases",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Convert Sorted Array to Binary Search Tree",
+        "difficulty": "Easy",
+        "pattern": "BST Ops",
+        "concepts": "Balanced BST Construction",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Convert BST to Greater Tree",
+        "difficulty": "Medium",
+        "pattern": "BST Ops",
+        "concepts": "Reverse Inorder Modification",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Kth Smallest Element in a BST",
+        "difficulty": "Medium",
+        "pattern": "BST Ops",
+        "concepts": "Inorder Traversal + Count",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Recover Binary Search Tree",
+        "difficulty": "Medium",
+        "pattern": "BST Ops",
+        "concepts": "Inorder Traversal + Swap",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Construct Binary Tree from Preorder and Inorder Traversal",
+        "difficulty": "Medium",
+        "pattern": "Tree Construction",
+        "concepts": "Divide and Conquer",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Construct Binary Tree from Inorder and Postorder Traversal",
+        "difficulty": "Medium",
+        "pattern": "Tree Construction",
+        "concepts": "Recursive Construction",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Serialize and Deserialize Binary Tree",
+        "difficulty": "Hard",
+        "pattern": "Serialization",
+        "concepts": "String Representation",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Serialize and Deserialize BST",
+        "difficulty": "Medium",
+        "pattern": "Serialization",
+        "concepts": "BST-specific Serialization",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Cameras",
+        "difficulty": "Hard",
+        "pattern": "Tree DP",
+        "concepts": "State-based DP on Trees",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "House Robber III",
+        "difficulty": "Medium",
+        "pattern": "Tree DP",
+        "concepts": "Rob/Not Rob States",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Maximum Path Sum",
+        "difficulty": "Hard",
+        "pattern": "Tree DP",
+        "concepts": "Path Sum Optimization",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Longest Univalue Path",
+        "difficulty": "Medium",
+        "pattern": "Tree DP",
+        "concepts": "Same Value Path Length",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Binary Tree Coloring Game",
+        "difficulty": "Medium",
+        "pattern": "Tree DP",
+        "concepts": "Subtree Size Analysis",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Count Complete Tree Nodes",
+        "difficulty": "Medium",
+        "pattern": "Complete Tree",
+        "concepts": "Binary Search on Tree",
+        "patternGroup": "Tree Patterns"
+      },
+      {
+        "problem": "Sum Root to Leaf Numbers",
+        "difficulty": "Medium",
+        "pattern": "DFS",
+        "concepts": "Path Number Formation",
+        "patternGroup": "Tree Patterns"
+      }
+    ]
+  },
+  {
+    "title": "Heap Patterns",
+    "count": 25,
+    "questions": [
+      {
+        "problem": "Kth Largest Element in an Array",
+        "difficulty": "Medium",
+        "pattern": "Top-K Elements",
+        "concepts": "Min-Heap of Size K",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Find Kth Largest Element in a Stream",
+        "difficulty": "Easy",
+        "pattern": "Kth Largest/Smallest",
+        "concepts": "Min-Heap Maintenance",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Top K Frequent Elements",
+        "difficulty": "Medium",
+        "pattern": "Top-K Elements",
+        "concepts": "Frequency + Heap",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "K Closest Points to Origin",
+        "difficulty": "Medium",
+        "pattern": "Top-K Elements",
+        "concepts": "Distance-based Heap",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Kth Smallest Element in a Sorted Matrix",
+        "difficulty": "Medium",
+        "pattern": "Kth Largest/Smallest",
+        "concepts": "Multi-way Merge",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Find K Pairs with Smallest Sums",
+        "difficulty": "Medium",
+        "pattern": "Top-K Elements",
+        "concepts": "Pair Generation + Heap",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Merge k Sorted Lists",
+        "difficulty": "Hard",
+        "pattern": "Merge K Sorted Lists",
+        "concepts": "Priority Queue Merging",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Merge k Sorted Arrays",
+        "difficulty": "Medium",
+        "pattern": "Merge K Sorted Lists",
+        "concepts": "K-way Merge",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Smallest Range Covering Elements from K Lists",
+        "difficulty": "Hard",
+        "pattern": "Merge K Sorted Lists",
+        "concepts": "Range Optimization",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Task Scheduler",
+        "difficulty": "Medium",
+        "pattern": "Scheduling",
+        "concepts": "Greedy + Heap",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Meeting Rooms II",
+        "difficulty": "Medium",
+        "pattern": "Scheduling",
+        "concepts": "Interval Scheduling",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Course Schedule III",
+        "difficulty": "Hard",
+        "pattern": "Scheduling",
+        "concepts": "Greedy Course Selection",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Reorganize String",
+        "difficulty": "Medium",
+        "pattern": "Scheduling",
+        "concepts": "Character Frequency Scheduling",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Find Median from Data Stream",
+        "difficulty": "Hard",
+        "pattern": "Median of Data Stream",
+        "concepts": "Two Heaps (Max + Min)",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Sliding Window Median",
+        "difficulty": "Hard",
+        "pattern": "Median of Data Stream",
+        "concepts": "Dynamic Median Calculation",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Shortest Path in Binary Matrix",
+        "difficulty": "Medium",
+        "pattern": "Dijkstra's Algorithm",
+        "concepts": "Uniform Cost Search",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Network Delay Time",
+        "difficulty": "Medium",
+        "pattern": "Dijkstra's Algorithm",
+        "concepts": "Single Source Shortest Path",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Path with Maximum Probability",
+        "difficulty": "Medium",
+        "pattern": "Dijkstra's Algorithm",
+        "concepts": "Maximum Probability Path",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Cheapest Flights Within K Stops",
+        "difficulty": "Medium",
+        "pattern": "Dijkstra's Algorithm",
+        "concepts": "Constrained Shortest Path",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "IPO",
+        "difficulty": "Hard",
+        "pattern": "Heap + Greedy",
+        "concepts": "Capital Maximization",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Maximum Performance of a Team",
+        "difficulty": "Hard",
+        "pattern": "Heap + Greedy",
+        "concepts": "Efficiency Optimization",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Single-Threaded CPU",
+        "difficulty": "Medium",
+        "pattern": "Heap + Greedy",
+        "concepts": "Task Processing Simulation",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Minimum Cost to Connect Sticks",
+        "difficulty": "Medium",
+        "pattern": "Heap + Greedy",
+        "concepts": "Huffman Coding Pattern",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Last Stone Weight",
+        "difficulty": "Easy",
+        "pattern": "Basic Heap Ops",
+        "concepts": "Max-Heap Operations",
+        "patternGroup": "Heap Patterns"
+      },
+      {
+        "problem": "Ugly Number II",
+        "difficulty": "Medium",
+        "pattern": "Heapify",
+        "concepts": "Multiple Factor Generation",
+        "patternGroup": "Heap Patterns"
+      }
+    ]
+  },
+  {
+    "title": "Graph Patterns",
+    "count": 35,
+    "questions": [
+      {
+        "problem": "Number of Islands",
+        "difficulty": "Medium",
+        "pattern": "BFS/DFS",
+        "concepts": "Connected Components",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Clone Graph",
+        "difficulty": "Medium",
+        "pattern": "BFS/DFS",
+        "concepts": "Graph Cloning",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Course Schedule",
+        "difficulty": "Medium",
+        "pattern": "Topological Sort",
+        "concepts": "Cycle Detection in DAG",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Course Schedule II",
+        "difficulty": "Medium",
+        "pattern": "Topological Sort",
+        "concepts": "Kahn's Algorithm",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Alien Dictionary",
+        "difficulty": "Hard",
+        "pattern": "Topological Sort",
+        "concepts": "Character Ordering",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Sequence Reconstruction",
+        "difficulty": "Medium",
+        "pattern": "Topological Sort",
+        "concepts": "Unique Topological Order",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Find Minimum Height Trees",
+        "difficulty": "Medium",
+        "pattern": "Topological Sort",
+        "concepts": "Tree Centroid Finding",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Network Delay Time",
+        "difficulty": "Medium",
+        "pattern": "Dijkstra's",
+        "concepts": "Single Source Shortest Path",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Path with Maximum Probability",
+        "difficulty": "Medium",
+        "pattern": "Dijkstra's",
+        "concepts": "Maximum Probability Path",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Cheapest Flights Within K Stops",
+        "difficulty": "Medium",
+        "pattern": "Bellman-Ford",
+        "concepts": "Limited Hop Shortest Path",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+        "difficulty": "Medium",
+        "pattern": "Floyd-Warshall",
+        "concepts": "All Pairs Shortest Path",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Minimum Spanning Tree",
+        "difficulty": "Medium",
+        "pattern": "Kruskal's MST",
+        "concepts": "Union-Find + Edge Sorting",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Connecting Cities With Minimum Cost",
+        "difficulty": "Medium",
+        "pattern": "Prim's MST",
+        "concepts": "Priority Queue MST",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Accounts Merge",
+        "difficulty": "Medium",
+        "pattern": "Union-Find",
+        "concepts": "Email Account Grouping",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Number of Provinces",
+        "difficulty": "Medium",
+        "pattern": "Union-Find",
+        "concepts": "Connected Components",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Redundant Connection",
+        "difficulty": "Medium",
+        "pattern": "Union-Find",
+        "concepts": "Cycle Detection",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Most Stones Removed with Same Row or Column",
+        "difficulty": "Medium",
+        "pattern": "Union-Find",
+        "concepts": "Component Size Analysis",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Strongly Connected Components",
+        "difficulty": "Hard",
+        "pattern": "Tarjan's SCC",
+        "concepts": "Low-link Values",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Critical Connections in a Network",
+        "difficulty": "Hard",
+        "pattern": "Tarjan's Algorithm",
+        "concepts": "Bridge Finding",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Articulation Points",
+        "difficulty": "Hard",
+        "pattern": "Tarjan's Algorithm",
+        "concepts": "Cut Vertex Detection",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Kosaraju's Algorithm",
+        "difficulty": "Hard",
+        "pattern": "Kosaraju's SCC",
+        "concepts": "Two DFS SCC",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Reconstruct Itinerary",
+        "difficulty": "Medium",
+        "pattern": "Eulerian Path",
+        "concepts": "Hierholzer's Algorithm",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Valid Arrangement of Pairs",
+        "difficulty": "Hard",
+        "pattern": "Eulerian Path",
+        "concepts": "Directed Graph Eulerian Path",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Word Ladder",
+        "difficulty": "Hard",
+        "pattern": "BFS",
+        "concepts": "Shortest Transformation",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Word Ladder II",
+        "difficulty": "Hard",
+        "pattern": "BFS",
+        "concepts": "All Shortest Paths",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Open the Lock",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "State Space Search",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Minimum Knight Moves",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Bidirectional BFS",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Shortest Path in Binary Matrix",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Grid Shortest Path",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "01 Matrix",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Multi-source BFS",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "As Far from Land as Possible",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Maximum Distance BFS",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Rotting Oranges",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Multi-source Simultaneous BFS",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Walls and Gates",
+        "difficulty": "Medium",
+        "pattern": "BFS",
+        "concepts": "Distance to Nearest Gate",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Surrounded Regions",
+        "difficulty": "Medium",
+        "pattern": "DFS",
+        "concepts": "Boundary-connected Regions",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Pacific Atlantic Water Flow",
+        "difficulty": "Medium",
+        "pattern": "DFS",
+        "concepts": "Dual Source Reachability",
+        "patternGroup": "Graph Patterns"
+      },
+      {
+        "problem": "Keys and Rooms",
+        "difficulty": "Medium",
+        "pattern": "DFS",
+        "concepts": "Graph Connectivity",
+        "patternGroup": "Graph Patterns"
+      }
+    ]
+  },
+  {
+    "title": "Dynamic Programming Patterns",
+    "count": 51,
+    "questions": [
+      {
+        "problem": "Maximum Subarray",
+        "difficulty": "Easy",
+        "pattern": "Kadane's Algorithm",
+        "concepts": "Maximum Contiguous Sum",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Maximum Product Subarray",
+        "difficulty": "Medium",
+        "pattern": "Kadane's Algorithm",
+        "concepts": "Product Variant",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Maximum Sum Circular Subarray",
+        "difficulty": "Medium",
+        "pattern": "Kadane's Algorithm",
+        "concepts": "Circular Array Extension",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Fibonacci Number",
+        "difficulty": "Easy",
+        "pattern": "Basic DP",
+        "concepts": "Memoization/Tabulation",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Climbing Stairs",
+        "difficulty": "Easy",
+        "pattern": "Basic DP",
+        "concepts": "Path Counting",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "House Robber",
+        "difficulty": "Medium",
+        "pattern": "Basic DP",
+        "concepts": "Adjacent Constraint",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "House Robber II",
+        "difficulty": "Medium",
+        "pattern": "Basic DP",
+        "concepts": "Circular House Robber",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Longest Common Subsequence",
+        "difficulty": "Medium",
+        "pattern": "LCS",
+        "concepts": "2D DP on Strings",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Longest Common Substring",
+        "difficulty": "Medium",
+        "pattern": "LCS",
+        "concepts": "Contiguous Subsequence",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Shortest Common Supersequence",
+        "difficulty": "Hard",
+        "pattern": "LCS",
+        "concepts": "LCS Extension",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Longest Increasing Subsequence",
+        "difficulty": "Medium",
+        "pattern": "LIS",
+        "concepts": "Binary Search Optimization",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Number of Longest Increasing Subsequence",
+        "difficulty": "Medium",
+        "pattern": "LIS",
+        "concepts": "Count LIS",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Russian Doll Envelopes",
+        "difficulty": "Hard",
+        "pattern": "LIS",
+        "concepts": "2D LIS Problem",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "0/1 Knapsack",
+        "difficulty": "Medium",
+        "pattern": "Knapsack",
+        "concepts": "Weight Constraint Optimization",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Partition Equal Subset Sum",
+        "difficulty": "Medium",
+        "pattern": "Knapsack",
+        "concepts": "Subset Sum Variant",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Target Sum",
+        "difficulty": "Medium",
+        "pattern": "Knapsack",
+        "concepts": "Assignment Knapsack",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Ones and Zeroes",
+        "difficulty": "Medium",
+        "pattern": "Knapsack",
+        "concepts": "2D Knapsack",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Unbounded Knapsack",
+        "difficulty": "Medium",
+        "pattern": "Knapsack",
+        "concepts": "Unlimited Items",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Coin Change",
+        "difficulty": "Medium",
+        "pattern": "Coin Change",
+        "concepts": "Minimum Coins",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Coin Change 2",
+        "difficulty": "Medium",
+        "pattern": "Coin Change",
+        "concepts": "Number of Ways",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Perfect Squares",
+        "difficulty": "Medium",
+        "pattern": "Coin Change",
+        "concepts": "Coin Change Variant",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Minimum Cost For Tickets",
+        "difficulty": "Medium",
+        "pattern": "Coin Change",
+        "concepts": "Multi-day Tickets",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Matrix Chain Multiplication",
+        "difficulty": "Hard",
+        "pattern": "Matrix Chain",
+        "concepts": "Optimal Parenthesization",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Burst Balloons",
+        "difficulty": "Hard",
+        "pattern": "Matrix Chain",
+        "concepts": "Interval DP",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Minimum Cost to Cut a Stick",
+        "difficulty": "Hard",
+        "pattern": "Matrix Chain",
+        "concepts": "Cut Cost Optimization",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Edit Distance",
+        "difficulty": "Hard",
+        "pattern": "Edit Distance",
+        "concepts": "String Transformation",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Delete Operation for Two Strings",
+        "difficulty": "Medium",
+        "pattern": "Edit Distance",
+        "concepts": "Deletion-only Edit Distance",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Minimum ASCII Delete Sum",
+        "difficulty": "Medium",
+        "pattern": "Edit Distance",
+        "concepts": "Weighted Edit Distance",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Unique Paths",
+        "difficulty": "Medium",
+        "pattern": "Grid DP",
+        "concepts": "Path Counting",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Unique Paths II",
+        "difficulty": "Medium",
+        "pattern": "Grid DP",
+        "concepts": "Obstacle Handling",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Minimum Path Sum",
+        "difficulty": "Medium",
+        "pattern": "Grid DP",
+        "concepts": "Minimum Cost Path",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Maximum Path Sum in Grid",
+        "difficulty": "Medium",
+        "pattern": "Grid DP",
+        "concepts": "Maximum Benefit Path",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Cherry Pickup",
+        "difficulty": "Hard",
+        "pattern": "Grid DP",
+        "concepts": "Dual Path DP",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Dungeon Game",
+        "difficulty": "Hard",
+        "pattern": "Grid DP",
+        "concepts": "Reverse DP",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Subset Sum Problem",
+        "difficulty": "Medium",
+        "pattern": "Subset Sum",
+        "concepts": "Boolean DP",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Partition Equal Subset Sum",
+        "difficulty": "Medium",
+        "pattern": "Subset Sum",
+        "concepts": "Equal Partition",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Count of Subset Sum",
+        "difficulty": "Medium",
+        "pattern": "Subset Sum",
+        "concepts": "Count Subsets",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Minimum Subset Sum Difference",
+        "difficulty": "Medium",
+        "pattern": "Subset Sum",
+        "concepts": "Minimize Difference",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Palindrome Partitioning II",
+        "difficulty": "Hard",
+        "pattern": "DP on Strings",
+        "concepts": "Minimum Cuts",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Palindromic Substrings",
+        "difficulty": "Medium",
+        "pattern": "DP on Strings",
+        "concepts": "Count Palindromes",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Longest Palindromic Subsequence",
+        "difficulty": "Medium",
+        "pattern": "DP on Strings",
+        "concepts": "Subsequence Palindrome",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Count Different Palindromic Subsequences",
+        "difficulty": "Hard",
+        "pattern": "DP on Strings",
+        "concepts": "Count Distinct Palindromes",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Word Break",
+        "difficulty": "Medium",
+        "pattern": "DP on Strings",
+        "concepts": "String Segmentation",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Word Break II",
+        "difficulty": "Hard",
+        "pattern": "DP on Strings",
+        "concepts": "All Segmentations",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "N-th Tribonacci Number",
+        "difficulty": "Easy",
+        "pattern": "Basic DP",
+        "concepts": "Extended Fibonacci",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Min Cost Climbing Stairs",
+        "difficulty": "Easy",
+        "pattern": "Basic DP",
+        "concepts": "Cost-based Climbing",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Paint House",
+        "difficulty": "Medium",
+        "pattern": "Basic DP",
+        "concepts": "Color Choice DP",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Paint Fence",
+        "difficulty": "Medium",
+        "pattern": "Basic DP",
+        "concepts": "Adjacent Color Constraint",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Decode Ways",
+        "difficulty": "Medium",
+        "pattern": "Basic DP",
+        "concepts": "String Decoding",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Unique Binary Search Trees",
+        "difficulty": "Medium",
+        "pattern": "Basic DP",
+        "concepts": "Catalan Numbers",
+        "patternGroup": "Dynamic Programming Patterns"
+      },
+      {
+        "problem": "Interleaving String",
+        "difficulty": "Medium",
+        "pattern": "DP on Strings",
+        "concepts": "2D String DP",
+        "patternGroup": "Dynamic Programming Patterns"
+      }
+    ]
+  },
+  {
+    "title": "Bit Manipulation Patterns",
+    "count": 20,
+    "questions": [
+      {
+        "problem": "Number of 1 Bits",
+        "difficulty": "Easy",
+        "pattern": "Count Set Bits",
+        "concepts": "Bit Counting",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Counting Bits",
+        "difficulty": "Easy",
+        "pattern": "Count Set Bits",
+        "concepts": "DP + Bit Manipulation",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Hamming Distance",
+        "difficulty": "Easy",
+        "pattern": "Count Set Bits",
+        "concepts": "XOR + Bit Count",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Total Hamming Distance",
+        "difficulty": "Medium",
+        "pattern": "Count Set Bits",
+        "concepts": "Bit Position Analysis",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Brian Kernighan's Algorithm",
+        "difficulty": "Easy",
+        "pattern": "Brian Kernighan's",
+        "concepts": "Efficient Bit Clearing",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Power of Two",
+        "difficulty": "Easy",
+        "pattern": "Power of Two Checks",
+        "concepts": "Single Bit Check",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Power of Four",
+        "difficulty": "Easy",
+        "pattern": "Power of Two Checks",
+        "concepts": "Pattern Recognition",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Single Number",
+        "difficulty": "Easy",
+        "pattern": "XOR Tricks",
+        "concepts": "XOR Property",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Single Number II",
+        "difficulty": "Medium",
+        "pattern": "XOR Tricks",
+        "concepts": "Bit Manipulation with State",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Single Number III",
+        "difficulty": "Medium",
+        "pattern": "XOR Tricks",
+        "concepts": "Two Different Numbers",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Missing Number",
+        "difficulty": "Easy",
+        "pattern": "XOR Tricks",
+        "concepts": "XOR All Numbers",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Find the Difference",
+        "difficulty": "Easy",
+        "pattern": "XOR Tricks",
+        "concepts": "Character XOR",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Subsets",
+        "difficulty": "Medium",
+        "pattern": "Subset Generation",
+        "concepts": "Bitmask Enumeration",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Subsets II",
+        "difficulty": "Medium",
+        "pattern": "Subset Generation",
+        "concepts": "Duplicate Handling",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Maximum XOR of Two Numbers in an Array",
+        "difficulty": "Medium",
+        "pattern": "Bitmask DP",
+        "concepts": "Trie for XOR",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Partition to K Equal Sum Subsets",
+        "difficulty": "Medium",
+        "pattern": "Bitmask DP",
+        "concepts": "State Compression",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Shortest Path Visiting All Nodes",
+        "difficulty": "Hard",
+        "pattern": "Bitmask DP",
+        "concepts": "TSP-like Problem",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Maximum Students Taking Exam",
+        "difficulty": "Hard",
+        "pattern": "Bitmask DP",
+        "concepts": "Seating Arrangement",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Reverse Bits",
+        "difficulty": "Easy",
+        "pattern": "Bit Operations",
+        "concepts": "Bit Reversal",
+        "patternGroup": "Bit Manipulation Patterns"
+      },
+      {
+        "problem": "Bitwise AND of Numbers Range",
+        "difficulty": "Medium",
+        "pattern": "Bit Operations",
+        "concepts": "Range Bit Analysis",
+        "patternGroup": "Bit Manipulation Patterns"
+      }
+    ]
+  },
+  {
+    "title": "Mathematical Patterns",
+    "count": 25,
+    "questions": [
+      {
+        "problem": "Count Primes",
+        "difficulty": "Medium",
+        "pattern": "Sieve of Eratosthenes",
+        "concepts": "Prime Number Generation",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Ugly Number II",
+        "difficulty": "Medium",
+        "pattern": "Sieve of Eratosthenes",
+        "concepts": "Multiple Factor Numbers",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Super Ugly Number",
+        "difficulty": "Medium",
+        "pattern": "Sieve of Eratosthenes",
+        "concepts": "Generalized Ugly Numbers",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Greatest Common Divisor of Strings",
+        "difficulty": "Easy",
+        "pattern": "GCD",
+        "concepts": "String GCD",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "X of a Kind in a Deck of Cards",
+        "difficulty": "Easy",
+        "pattern": "GCD",
+        "concepts": "Group Size GCD",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Water and Jug Problem",
+        "difficulty": "Medium",
+        "pattern": "Extended GCD",
+        "concepts": "Linear Diophantine Equation",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Pow(x, n)",
+        "difficulty": "Medium",
+        "pattern": "Fast Exponentiation",
+        "concepts": "Binary Exponentiation",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Super Pow",
+        "difficulty": "Medium",
+        "pattern": "Modular Exponentiation",
+        "concepts": "Large Number Exponentiation",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Modular Exponentiation",
+        "difficulty": "Medium",
+        "pattern": "Modular Exponentiation",
+        "concepts": "Fast Modular Power",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Factorial Trailing Zeroes",
+        "difficulty": "Medium",
+        "pattern": "Prime Factorization",
+        "concepts": "Factor of 5 Counting",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Preimage Size of Factorial Zeroes Function",
+        "difficulty": "Hard",
+        "pattern": "Prime Factorization",
+        "concepts": "Inverse Function",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Happy Number",
+        "difficulty": "Easy",
+        "pattern": "Mathematical Properties",
+        "concepts": "Cycle Detection",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Ugly Number",
+        "difficulty": "Easy",
+        "pattern": "Mathematical Properties",
+        "concepts": "Factor Analysis",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Perfect Number",
+        "difficulty": "Easy",
+        "pattern": "Mathematical Properties",
+        "concepts": "Divisor Sum",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Self Dividing Numbers",
+        "difficulty": "Easy",
+        "pattern": "Mathematical Properties",
+        "concepts": "Digit Analysis",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Base 7",
+        "difficulty": "Easy",
+        "pattern": "Number System",
+        "concepts": "Base Conversion",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Convert a Number to Hexadecimal",
+        "difficulty": "Easy",
+        "pattern": "Number System",
+        "concepts": "Base 16 Conversion",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Excel Sheet Column Number",
+        "difficulty": "Easy",
+        "pattern": "Number System",
+        "concepts": "Base 26 Conversion",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Excel Sheet Column Title",
+        "difficulty": "Easy",
+        "pattern": "Number System",
+        "concepts": "Reverse Base 26",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Valid Perfect Square",
+        "difficulty": "Easy",
+        "pattern": "Mathematical Properties",
+        "concepts": "Perfect Square Test",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Sqrt(x)",
+        "difficulty": "Easy",
+        "pattern": "Mathematical Properties",
+        "concepts": "Integer Square Root",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Reach a Number",
+        "difficulty": "Medium",
+        "pattern": "Mathematical Analysis",
+        "concepts": "Arithmetic Progression",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Rectangle Area",
+        "difficulty": "Medium",
+        "pattern": "Geometric Math",
+        "concepts": "Area Calculation",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Valid Square",
+        "difficulty": "Medium",
+        "pattern": "Geometric Math",
+        "concepts": "Distance Validation",
+        "patternGroup": "Mathematical Patterns"
+      },
+      {
+        "problem": "Largest Triangle Area",
+        "difficulty": "Easy",
+        "pattern": "Geometric Math",
+        "concepts": "Triangle Area Formula",
+        "patternGroup": "Mathematical Patterns"
+      }
+    ]
+  },
+  {
+    "title": "Advanced Data Structures",
+    "count": 15,
+    "questions": [
+      {
+        "problem": "Implement Trie (Prefix Tree)",
+        "difficulty": "Medium",
+        "pattern": "Trie",
+        "concepts": "Prefix Tree Implementation",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Add and Search Word - Data structure design",
+        "difficulty": "Medium",
+        "pattern": "Trie",
+        "concepts": "Wildcard Search",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Word Search II",
+        "difficulty": "Hard",
+        "pattern": "Trie",
+        "concepts": "Grid Word Search",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Design Add and Search Words Data Structure",
+        "difficulty": "Medium",
+        "pattern": "Trie",
+        "concepts": "Dynamic Word Addition",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Replace Words",
+        "difficulty": "Medium",
+        "pattern": "Trie",
+        "concepts": "Root Word Replacement",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Map Sum Pairs",
+        "difficulty": "Medium",
+        "pattern": "Trie",
+        "concepts": "Prefix Sum in Trie",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Range Sum Query - Mutable",
+        "difficulty": "Medium",
+        "pattern": "Segment Tree",
+        "concepts": "Range Update/Query",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Range Minimum Query",
+        "difficulty": "Medium",
+        "pattern": "Segment Tree",
+        "concepts": "Range Minimum",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Count of Smaller Numbers After Self",
+        "difficulty": "Hard",
+        "pattern": "Fenwick Tree",
+        "concepts": "Order Statistics",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Range Sum Query 2D - Mutable",
+        "difficulty": "Hard",
+        "pattern": "Fenwick Tree",
+        "concepts": "2D BIT",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Reverse Pairs",
+        "difficulty": "Hard",
+        "pattern": "Fenwick Tree",
+        "concepts": "Inversion Count",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "Create Sorted Array through Instructions",
+        "difficulty": "Hard",
+        "pattern": "Fenwick Tree",
+        "concepts": "Dynamic Ranking",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "My Calendar I",
+        "difficulty": "Medium",
+        "pattern": "Segment Tree",
+        "concepts": "Interval Booking",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "My Calendar II",
+        "difficulty": "Medium",
+        "pattern": "Segment Tree",
+        "concepts": "Double Booking Prevention",
+        "patternGroup": "Advanced Data Structures"
+      },
+      {
+        "problem": "My Calendar III",
+        "difficulty": "Hard",
+        "pattern": "Segment Tree",
+        "concepts": "Maximum Concurrent Events",
+        "patternGroup": "Advanced Data Structures"
+      }
+    ]
+  }
+]
